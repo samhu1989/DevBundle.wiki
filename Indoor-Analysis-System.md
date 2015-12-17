@@ -2,7 +2,7 @@
 ## Configure:
 ## Step By Step:
 ### 1.Global Registration:
-Open Global Align Tool:
+Open Global Align Tool:  
 [[/imgs/snapshots/global_align_edit.png|height=240px|alt=Global Align In Edit]]
 [[/imgs/snapshots/global_align_widget.png|height=240px|alt=Global Align In Edit]]
 ### 2.Extract and Remove Background:
