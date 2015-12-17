@@ -6,7 +6,7 @@ Open Global Align Tool:
 [[/imgs/snapshots/global_align_edit.png|height=240px|alt=Global Align In Edit]]
 [[/imgs/snapshots/global_align_widget.png|height=240px|alt=Global Align In Edit]]  
 By Push The Button "Load Down Sampled", You Can load the Down-Sampled Input Frames into the Global Registration Tool
-With the key &larr and &rarr
+With the key \&larr and \&rarr
 ### 2.Extract and Remove Background:
 ### 3.Build Supervoxel:
 ### 4.Segmentation By Region Grow:
