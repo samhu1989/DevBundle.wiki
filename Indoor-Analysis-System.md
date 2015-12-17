@@ -8,8 +8,8 @@ Open Global Align Tool:
 By Push The Button "Load Down Sampled",  
 you can load the Down-Sampled Input Frames into the "Global Registration"  
 With the key ← and →,  
-you can change between different frames inside the "Global Registration"
-With Shift+Left_Key of Mouse (Shift + 鼠标左键),  
+you can change between different frames inside the "Global Registration"  
+With Shift+Left_Key of mouse (Shift + 鼠标左键),  
 you can pick points from the current frame inside the "Global Registration"  
 After four points picked ( three from floor and one from wall ),  
 you can push "Align up to Z+" to align the upside to z+ axis     
