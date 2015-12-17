@@ -8,7 +8,8 @@ Open Global Align Tool:
 By Push The Button "Load Down Sampled",  
 you can load the Down-Sampled Input Frames into the "Global Registration"  
 With the key ← and →,  
-you can change between different Frames inside the "Global Registration"
+you can change between different Frames inside the "Global Registration"  
+[[/imgs/snapshots/global_align_pick_points.png|height=240px|alt=Global Align In Edit]] 
 ### 2.Extract and Remove Background:
 ### 3.Build Supervoxel:
 ### 4.Segmentation By Region Grow:
