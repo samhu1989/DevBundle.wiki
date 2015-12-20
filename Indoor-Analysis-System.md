@@ -17,6 +17,7 @@ you can push "Align up to Z+" to align the upside to z+ axis
 [[/imgs/snapshots/global_align_up_to_z+.png|height=240px|alt=Global Align In Edit]] 
 ### 2.Extract and Remove Background:
 ### 3.Build Supervoxel:
+When building supervoxels, for the convenience, please choose the costum color mode under the "View" menu
 ### 4.Segmentation By Region Grow:
 ### 5.Unify Label:
 ### 6.Register to Objects:
