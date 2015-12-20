@@ -33,5 +33,6 @@ Get results looks like and Save Results:
 [[/imgs/snapshots/regiongrow_result.png|height=240px|alt=Regiongrow Result]]
 [[/imgs/snapshots/regiongrow_save.png|height=240px|alt=Regiongrow Save]]   
 ### 5.Unify Label:
+Currently this step can be done both automatically and manually. 
 ### 6.Register to Objects:
 ### 7.Segmentation By GraphCut:
