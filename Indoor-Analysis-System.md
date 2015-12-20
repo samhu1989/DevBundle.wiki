@@ -29,7 +29,7 @@ You can use the "VoxelGraph" draw mode (you can invoke the draw mode menu by rig
 ### 4.Segmentation By Region Grow:
 Do "Region Grow" under "Edit":  
 [[/imgs/snapshots/regiongrow_edit.png|height=240px|alt=Regiongrow Edit]]  
-Get results looks like and Save Results:
+Get results looks like and Save Results:  
 [[/imgs/snapshots/regiongrow_result.png|height=240px|alt=Regiongrow Result]]
 [[/imgs/snapshots/regiongrow_save.png|height=240px|alt=Regiongrow Save]]   
 ### 5.Unify Label:
