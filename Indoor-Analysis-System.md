@@ -2,7 +2,9 @@
 ## Configure:
 The algorithm can be configured by the "*.config" files.  
 When the software is launched the "Default.config" is automatically loaded.
+[[/imgs/snapshots/configure_default.png|height=240px|alt=Configure Default]]
 Every time you want to change the configurations, you need to reload a "*.config" file.
+[[/imgs/snapshots/configure_reload.png|height=240px|alt=Configure Reload]]
 ## Step By Step:
 ### 1.Global Registration:
 Open Global Align Tool:  
