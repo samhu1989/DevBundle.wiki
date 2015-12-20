@@ -23,7 +23,7 @@ Use the "supervoxel" under the "Edit", you can build the supervoxels for each fr
 Then use the "save" under the "File" to save the result just in case it is crashed. 
 [[/imgs/snapshots/supervoxel_edit.png|height=240px|alt=Supervoxel Edit]]
 [[/imgs/snapshots/supervoxel_save.png|height=240px|alt=Supervoxel Save]]  
-You can use the "VoxelGraph" draw mode (you can invoke the draw mode menu by right click inside the frame view) to see the supervoxel graph built by Supervoxel algorithm    
+You can use the "VoxelGraph" draw mode (you can invoke the draw mode menu by right click inside the frame view 鼠标右键点击frame所在的子窗口可以激发一个选择不同绘制模式的菜单) to see the supervoxel graph built by Supervoxel algorithm    
 [[/imgs/snapshots/supervoxel_voxelgraph.png|height=240px|alt=Supervoxel Draw Model]]
 [[/imgs/snapshots/supervoxel_voxelgraph_lines.png|height=240px|alt=Supervoxel View]]   
 ### 4.Segmentation By Region Grow:
