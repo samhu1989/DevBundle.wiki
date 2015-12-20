@@ -21,7 +21,7 @@ When building supervoxels, for the convenience, please choose the costum color m
 [[/imgs/snapshots/supervoxel_custom_color.png|height=240px|alt=Supervoxel Custom Color]]  
 Use the "supervoxel" under the "Edit", you can build the supervoxels for each frame.  
 Then use the "save" under the "File" to save the result just in case it is crashed. 
-[[/imgs/snapshots/supervoxel_edit.png|height=240px|alt=Supervoxel Edit]]  
+[[/imgs/snapshots/supervoxel_edit.png|height=240px|alt=Supervoxel Edit]]
 [[/imgs/snapshots/supervoxel_save.png|height=240px|alt=Supervoxel Save]] 
 ### 4.Segmentation By Region Grow:
 ### 5.Unify Label:
