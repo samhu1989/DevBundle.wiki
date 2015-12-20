@@ -22,7 +22,10 @@ When building supervoxels, for the convenience, please choose the costum color m
 Use the "supervoxel" under the "Edit", you can build the supervoxels for each frame.  
 Then use the "save" under the "File" to save the result just in case it is crashed. 
 [[/imgs/snapshots/supervoxel_edit.png|height=240px|alt=Supervoxel Edit]]
-[[/imgs/snapshots/supervoxel_save.png|height=240px|alt=Supervoxel Save]] 
+[[/imgs/snapshots/supervoxel_save.png|height=240px|alt=Supervoxel Save]]  
+You can use the "VoxelGraph" draw mode to see the supervoxel graph built by Supervoxel algorithm    
+[[/imgs/snapshots/supervoxel_voxelgraph.png|height=240px|alt=Supervoxel Draw Model]]
+[[/imgs/snapshots/supervoxel_voxelgraph_lines.png|height=240px|alt=Supervoxel View]]   
 ### 4.Segmentation By Region Grow:
 ### 5.Unify Label:
 ### 6.Register to Objects:
